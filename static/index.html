@@ -3,14 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="google-site-verification" content="o9zpudLlycrfkYWlN5T-iBOVj3nECV0VwAZxBNChfSo" />
+
   <meta name="description" content="ULTIMATE JARVIS — a futuristic personal AI assistant. Ask questions and get helpful answers.">
   <meta name="theme-color" content="#050b14">
+
   <title>ULTIMATE JARVIS | Your Personal AI Assistant</title>
+
   <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
   <div class="ambient ambient-one"></div>
   <div class="ambient ambient-two"></div>
+
   <header class="topbar">
     <a class="brand" href="/" aria-label="Ultimate Jarvis home">
       <span class="brand-mark">U<span>J</span></span>
@@ -24,13 +30,18 @@
       <p class="eyebrow">YOUR INTELLIGENT ASSISTANT</p>
       <h1>How can I<br><span>help you today?</span></h1>
       <p class="intro-copy">A smarter space to ask questions, explore ideas, and get things done.</p>
+
       <div class="core-wrap" aria-label="Abstract animated AI core">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
         <div class="core"><div class="core-inner">UJ</div></div>
         <span class="core-label">AI CORE</span>
       </div>
+
       <div class="feature-row">
-        <span><b></b> AI CHAT</span><span><b></b> VOICE INPUT</span><span><b></b> MOBILE READY</span>
+        <span><b></b> AI CHAT</span>
+        <span><b></b> VOICE INPUT</span>
+        <span><b></b> MOBILE READY</span>
       </div>
     </section>
 
@@ -39,27 +50,39 @@
         <div><span class="panel-kicker">LIVE CONSOLE</span><h2>Talk to JARVIS</h2></div>
         <button id="clearBtn" class="icon-btn" title="Clear conversation" aria-label="Clear conversation">↺</button>
       </div>
+
       <div id="messages" class="messages" aria-live="polite">
         <article class="message jarvis-message">
           <div class="avatar">UJ</div>
-          <div class="bubble"><span class="message-name">JARVIS</span><p>Hello! I'm ULTIMATE JARVIS. What would you like help with?</p></div>
+          <div class="bubble">
+            <span class="message-name">JARVIS</span>
+            <p>Hello! I'm ULTIMATE JARVIS. What would you like help with?</p>
+          </div>
         </article>
       </div>
+
       <div class="suggestions" id="suggestions">
         <button>Explain a difficult topic</button>
         <button>Help me plan my day</button>
         <button>Give me a Python tip</button>
       </div>
+
       <form id="chatForm" class="composer">
         <label class="sr-only" for="messageInput">Message JARVIS</label>
         <textarea id="messageInput" rows="1" maxlength="4000" placeholder="Message ULTIMATE JARVIS..." required></textarea>
         <button type="button" id="micBtn" class="mic-btn" title="Voice input" aria-label="Voice input">⌁</button>
         <button type="submit" id="sendBtn" class="send-btn" aria-label="Send message">➤</button>
       </form>
+
       <p class="privacy-note">AI can make mistakes. Don't share passwords or sensitive personal information.</p>
     </section>
   </main>
-  <footer><span>ULTIMATE JARVIS</span><span>Independent AI project · Built for web and mobile</span></footer>
+
+  <footer>
+    <span>ULTIMATE JARVIS</span>
+    <span>Independent AI project · Built for web and mobile</span>
+  </footer>
+
   <script src="/static/app.js"></script>
 </body>
 </html>
