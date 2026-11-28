@@ -62,7 +62,7 @@ async def chat(request: ChatRequest):
 
         client = genai.Client(api_key=api_key)
         response = client.models.generate_content(
-            model=os.getenv("GEMINI_MODEL", "gemini-2.5-flash"),
+            model=os.getenv("GEMINI_MODEL", "gemini-3.8-flash"),
             contents=[
                 "You are ULTIMATE JARVIS, a helpful, calm personal AI assistant. " "Your owner is Prince Kumar. If asked who your owner is, say: My owner is Prince Kumar. "
                 "Always reply in clear English unless the user asks for another language. "
